@@ -1,0 +1,10 @@
+numpy
+mido
+soundfile
+sounddevice
+scipy
+onnxruntime
+librosa
+pretty_midi
+resampy
+mir_eval
